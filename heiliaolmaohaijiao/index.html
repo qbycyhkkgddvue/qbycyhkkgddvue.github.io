@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料绿帽海角_情感关系观察_网络传闻辨识</title>
+<meta name="description" content="黑料绿帽海角聚焦情感关系话题与网络传闻，提供黑料绿帽海角式的现象观察、传闻辨识与理性讨论建议，帮助读者看清信息真伪。">
+<meta name="keywords" content="黑料绿帽海角,情感关系观察,网络传闻辨识,关系信任,信息核实">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="黑料绿帽海角_情感关系观察_网络传闻辨识">
+<meta property="og:description" content="黑料绿帽海角聚焦情感关系话题与网络传闻，提供现象观察、传闻辨识与理性讨论建议。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑料绿帽海角",
+  "url": "https://example.com/",
+  "description": "黑料绿帽海角：情感关系话题与网络传闻的信息观察与辨识平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑料绿帽海角",
+    "logo": "https://example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141a24;
+  --ink-2:#3a4557;
+  --muted:#6b7686;
+  --line:#e2e7ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1f5f8b;
+  --brand-2:#2d86bd;
+  --brand-soft:#e6f1f9;
+  --accent:#c2455a;
+  --accent-soft:#fbe9ed;
+  --ok:#1c7a58;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,26,36,.08);
+  --shadow-lg:0 16px 44px rgba(20,26,36,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.9vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.1vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* 顶部信息条 */
+.topbar{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;font-size:.86rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4em 1.4em;justify-content:space-between;align-items:center;padding:.55em 0}
+.topbar span{opacity:.92}
+
+/* 头部导航 */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1em;min-height:64px;flex-wrap:wrap;padding:.5em 0}
+.logo{font-size:1.22rem;font-weight:800;color:var(--ink);letter-spacing:1px;display:flex;align-items:center;gap:.5em}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 4px var(--brand-soft)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-toggle{margin-left:auto;display:none;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:.45em .8em;font-size:.95rem;cursor:pointer}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--brand)}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.2em;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5em .8em;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:500;transition:background .2s,color .2s}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 12% -10%,rgba(45,134,189,.18),transparent 60%),
+  radial-gradient(700px 380px at 92% 0%,rgba(194,69,90,.14),transparent 62%),
+  linear-gradient(180deg,#ffffff,#eef4fa);
+  border-bottom:1px solid var(--line)}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4em;align-items:center;padding:3.4em 0 3em}
+.hero .eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:1px;padding:.35em .9em;border-radius:999px;margin-bottom:1em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8em;margin-top:1.4em}
+.btn{display:inline-flex;align-items:center;gap:.5em;border:none;border-radius:999px;padding:.72em 1.5em;font-size:.98rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,139,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover}
+.hero-badge{position:absolute;bottom:-18px;left:-14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7em 1em;box-shadow:var(--shadow);font-size:.85rem;max-width:230px}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.1rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1em;margin:-1.6em 0 0;position:relative;z-index:5}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1em 1.2em;box-shadow:var(--shadow);text-align:center;transition:transform .2s,border-color .2s}
+.stat:hover{transform:translateY(-3px);border-color:var(--brand-2)}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* 通用 section */
+section{padding:3.2em 0}
+.section-head{max-width:52em;margin-bottom:1.8em}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;display:block;margin-bottom:.4em}
+.section-head p{color:var(--ink-2)}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3em}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4em;box-shadow:0 2px 10px rgba(20,26,36,.04);transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.card h3{margin-bottom:.5em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.9em}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.7em;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;padding:.2em .7em;border-radius:999px;background:var(--brand-soft);color:var(--brand)}
+.tag.pink{background:var(--accent-soft);color:var(--accent)}
+
+/* 筛选与搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8em;align-items:center;margin-bottom:1.6em}
+.chips{display:flex;flex-wrap:wrap;gap:.5em}
+.chip{font-family:inherit;font-size:.86rem;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42em 1em;cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5em;align-items:center}
+.search-box input{font-family:inherit;font-size:.92rem;padding:.55em .9em;border:1px solid var(--line);border-radius:999px;min-width:min(240px,60vw);color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-hint{font-size:.84rem;color:var(--muted);flex-basis:100%}
+.empty-hint{display:none;padding:1.4em;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+.empty-hint.is-show{display:block}
+
+/* 文章列表 */
+.article-list{display:grid;gap:1.2em}
+.article-card{display:grid;grid-template-columns:220px 1fr;gap:1.2em;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .22s,transform .22s}
+.article-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.article-card img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.article-body{padding:1.1em 1.4em 1.2em 0}
+.article-body h3{margin-bottom:.4em}
+.article-body p{font-size:.94rem;color:var(--ink-2)}
+.article-actions{display:flex;flex-wrap:wrap;gap:.6em;align-items:center;margin-top:.5em}
+.act{font-family:inherit;font-size:.84rem;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.34em .85em;cursor:pointer;display:inline-flex;align-items:center;gap:.4em;transition:all .18s}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.is-liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.act.is-saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+
+/* 观察手记 */
+.quote-block{background:linear-gradient(135deg,var(--brand),#163f5e);color:#fff;border-radius:22px;padding:2.4em;box-shadow:var(--shadow-lg)}
+.quote-block p{color:rgba(255,255,255,.92);font-size:clamp(1rem,1.7vw,1.15rem)}
+.quote-block h2{color:#fff}
+.quote-block .sign{font-size:.88rem;color:rgba(255,255,255,.72);margin-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8em}
+details.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2em 1.2em;transition:border-color .2s,box-shadow .2s}
+details.faq-item[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+details.faq-item summary{cursor:pointer;padding:.85em 0;font-weight:600;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1em;color:var(--ink)}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s}
+details.faq-item[open] summary::after{content:"−"}
+details.faq-item .faq-body{padding:0 0 1em;color:var(--ink-2);font-size:.95rem}
+
+/* 表单 */
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1em}
+.field{display:flex;flex-direction:column;gap:.35em}
+.field label{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.field input,.field select,.field textarea{font-family:inherit;font-size:.95rem;padding:.6em .85em;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft)}
+.field.full{grid-column:1/-1}
+.feedback{font-size:.88rem;color:var(--ok);min-height:1.4em;margin-top:.4em}
+
+/* 页脚 */
+footer.site-footer{background:#0f1a26;color:#c6d1dd;padding:2.8em 0 1.6em;margin-top:1em}
+footer .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8em}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+footer a{color:#c6d1dd}
+footer a:hover{color:#fff}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5em;font-size:.92rem}
+footer .about{font-size:.92rem;color:#9fb0c1}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2em;padding-top:1.2em;font-size:.84rem;color:#8fa0b1;display:flex;flex-wrap:wrap;gap:.6em 1.4em;justify-content:space-between}
+
+/* 回到顶部与 toast */
+.to-top{position:fixed;right:16px;bottom:18px;z-index:120;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;z-index:200;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow-lg);max-width:88vw;text-align:center}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2em;padding:2.6em 0}
+  .hero-visual{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  footer .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{flex-basis:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .main-nav.is-open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:.1em;padding:.5em 0 1em}
+  .main-nav a{padding:.7em .9em}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .article-card{grid-template-columns:1fr}
+  .article-card img{min-height:170px;max-height:220px}
+  .article-body{padding:1em 1.2em 1.2em}
+  .form-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .stats{margin-top:1em}
+  .hero-badge{position:static;margin-top:1em;max-width:none}
+  section{padding:2.4em 0}
+  footer .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:flex-start;font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>黑料绿帽海角 · 情感关系话题观察与信息辨识</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料绿帽海角 首页">
+      <span class="dot" aria-hidden="true"></span>黑料绿帽海角
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active" data-nav="top">首页</a></li>
+        <li><a href="#observe" data-nav="observe">话题观察</a></li>
+        <li><a href="#identify" data-nav="identify">传闻辨识</a></li>
+        <li><a href="#articles" data-nav="articles">深度文章</a></li>
+        <li><a href="#handbook" data-nav="handbook">理性手册</a></li>
+        <li><a href="#faq" data-nav="faq">常见疑问</a></li>
+        <li><a href="#contact" data-nav="contact">投稿联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">情感关系 · 信息健康 · 公开讨论</span>
+        <h1>黑料绿帽海角：把情感传闻放回事实的坐标系</h1>
+        <p class="lead">网络上关于亲密关系风波的说法层出不穷，黑料绿帽海角关注这些被快速传播、又被快速遗忘的片段。我们从信息源、叙述逻辑与证据链条出发，把情绪化的爆料还原成可以逐条检查的线索，帮助每一位读者在好奇之外保留一份清醒。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#articles">阅读深度文章</a>
+          <a class="btn btn-ghost" href="#identify">了解辨识方法</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=70" alt="黑料绿帽海角：两人在桌前核对信息资料，象征对情感传闻的理性辨识" loading="eager">
+        <div class="hero-badge">
+          <strong>127 条</strong>
+          本期归档的情感传闻样本，逐条标注信息来源与可信度。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat"><b>127</b><span>归档传闻样本</span></div>
+      <div class="stat"><b>86%</b><span>带完整来源标注</span></div>
+      <div class="stat"><b>41</b><span>关系信任专题</span></div>
+      <div class="stat"><b>3 步</b><span>基础核实流程</span></div>
+    </div>
+  </div>
+
+  <section id="observe">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">话题观察</span>
+        <h2>黑料绿帽海角在讨论什么</h2>
+        <p>这一话题之所以反复出现，不只是因为好奇心，更因为它触及了亲密关系里最难被证明也最难被否定的一件事：信任。我们把常见讨论拆成五个彼此独立、又能相互印证的观察角度。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">信息源</span>
+          <h3>传闻从哪里开始</h3>
+          <p>绝大多数黑料绿帽海角类内容，在最初阶段只有一句没有出处的描述。它可能来自聊天截图、匿名投稿、二手转述，甚至只是某人的推测。追溯最初发布者的身份和动机，往往比争论内容真假更有价值。</p>
+          <div class="meta"><span>观察维度</span><span>·</span><span>来源可追溯性</span></div>
+        </article>
+        <article class="card">
+          <span class="tag pink">证据</span>
+          <h3>截图不等于证据</h3>
+          <p>图像可以被裁切与拼接，文字可以脱离上下文，时间戳也能被忽略。判断一段爆料是否可信，要看它是否给出连续的、可交叉验证的细节，而不是看它是否足够刺激。</p>
+          <div class="meta"><span>观察维度</span><span>·</span><span>细节一致性</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">传播</span>
+          <h3>情绪如何被放大</h3>
+          <p>带有背叛色彩的情感传闻天然具备传播优势，它调动愤怒、同情与好奇，让人来不及核对就点了转发。黑料绿帽海角提醒读者，越是情绪被推高的时刻，越需要慢一步行动。</p>
+          <div class="meta"><span>观察维度</span><span>·</span><span>传播路径</span></div>
+        </article>
+        <article class="card">
+          <span class="tag pink">边界</span>
+          <h3>讨论与伤害的距离</h3>
+          <p>当讨论从“这件事是否真实”滑向“指认具体的人”，性质就发生了变化。围观者的一句评论可能比原始爆料更具杀伤力，因为围观者的数量远大于当事人。</p>
+          <div class="meta"><span>观察维度</span><span>·</span><span>公共讨论伦理</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">关系</span>
+          <h3>信任焦虑的底层结构</h3>
+          <p>许多读者关注这类话题，并非真想看热闹，而是在处理自己的不安：我能否确认对方的心意？这种焦虑需要沟通与边界来回应，而不是靠不断刷新别人的故事来缓解。</p>
+          <div class="meta"><span>观察维度</span><span>·</span><span>心理动因</span></div>
+        </article>
+        <article class="card">
+          <span class="tag pink">平台</span>
+          <h3>算法与内容供给</h3>
+          <p>平台倾向于推送互动率高的内容，而涉及情感冲突的叙述最容易获得互动。这意味着你看到的东西，是算法筛选后的结果，而不是现实世界的真实比例。</p>
+          <div class="meta"><span>观察维度</span><span>·</span><span>推荐机制</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="identify">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">传闻辨识</span>
+        <h2>面对黑料绿帽海角式内容的三步核实</h2>
+        <p>核实并不是专业媒体的特权，每个普通读者都可以用很低的成本完成基础判断。以下三步可以在几分钟内完成，足以过滤大部分明显不可靠的信息。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>第一步：找到最初的发布者</h3>
+          <p>把内容向前回传，找到第一次出现这条信息的账号或页面。观察它是否存在、是否长期运营、是否有明确身份，以及它为这条内容添加了哪些标签。一个设置于三天前、只发布过这一条内容的账号，其可信度需要打折看待。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：检查叙述是否自洽</h3>
+          <p>真实的事件通常有粗糙的边角：时间会有出入，人物会记错细节，叙述会出现重复。而精心编造的内容往往过于完整，起承转合流畅，甚至主动替读者解读动机。过于"完美"的爆料，反而需要更多追问。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：寻找独立信源</h3>
+          <p>如果同一件事只有一个人在讲，那么它仍然只是一个说法。真正的核实需要第二个不相关的信源：当事人的公开回应、可验证的时间线、第三方的观察记录。缺少交叉验证时，最稳妥的结论就是"暂无法确认"。</p>
+        </article>
+        <article class="card">
+          <h3>补充：留意推进节奏</h3>
+          <p>不少传闻按"爆料—发酵—反转—再反转"的节奏推进，每隔一段固定时间就有新料出现。这种节奏设计本身就是为了维持热度。当你发现自己被带入某种追更期待时，可以把注意力从事件本身转回信息来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">深度文章</span>
+        <h2>黑料绿帽海角精选阅读</h2>
+        <p>以下文章按主题分类，可点击标签筛选，也可用搜索框查找标题与摘要中的关键词。点赞与收藏状态会在本页即时保存，方便稍后回来继续阅读。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip is-on" data-filter="all">全部</button>
+          <button class="chip" data-filter="source">信息源</button>
+          <button class="chip" data-filter="emotion">情绪传播</button>
+          <button class="chip" data-filter="trust">关系信任</button>
+          <button class="chip" data-filter="law">边界与规则</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索文章</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或摘要…" autocomplete="off">
+        </div>
+        <p class="search-hint" id="searchHint">当前显示 5 篇文章，可按标签与关键词进一步筛选。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article-card" data-cat="source">
+          <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=600&q=70" alt="黑料绿帽海角文章配图：手机屏幕上的对话记录，提示信息来源核验的重要性" loading="lazy">
+          <div class="article-body">
+            <span class="tag">信息源</span>
+            <h3>谁在讲述这个故事：追溯情感爆料的起点</h3>
+            <p>一条情感传闻在转发十次之后，已经偏离了它最初的样子。本文梳理三次典型的传播链，说明为什么"找出第一个人"比争论内容本身更有助于接近事实。</p>
+            <div class="article-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 喜欢 <span class="like-num">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="emotion">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="黑料绿帽海角文章配图：正在阅读手机内容的人，思考情绪化传播的机制" loading="lazy">
+          <div class="article-body">
+            <span class="tag pink">情绪传播</span>
+            <h3>愤怒为什么会比事实跑得更快</h3>
+            <p>涉及背叛的叙述能在几小时内形成大规模讨论，原因既在内容结构，也在读者的心理机制。理解这一点，才能在想转发之前给自己留出十秒钟。</p>
+            <div class="article-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 喜欢 <span class="like-num">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="trust">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="黑料绿帽海角文章配图：两人在安静环境中交谈，讨论关系中的信任与边界" loading="lazy">
+          <div class="article-body">
+            <span class="tag">关系信任</span>
+            <h3>把焦虑说出口：比翻查手机更有效的方式</h3>
+            <p>信任一旦动摇，人容易向外部寻找答案。本文提供四个实际可用的对话开场，帮助把猜疑转化为可讨论的问题，而不是把关系推进更深的防御。</p>
+            <div class="article-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 喜欢 <span class="like-num">153</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="law">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=70" alt="黑料绿帽海角文章配图：文件与笔，象征讨论传播内容时的边界与规则意识" loading="lazy">
+          <div class="article-body">
+            <span class="tag">边界与规则</span>
+            <h3>围观的分寸：从讨论事件到指认个人</h3>
+            <p>当讨论开始指向具体姓名、住址与工作单位，事情就超出了信息范围。本文讨论围观者常被忽略的责任，以及三种应当立即停下的表达方式。</p>
+            <div class="article-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 喜欢 <span class="like-num">74</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="source emotion">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=70" alt="黑料绿帽海角文章配图：电脑屏幕与信息流，对应传闻反转的时间规律" loading="lazy">
+          <div class="article-body">
+            <span class="tag pink">传播与反转</span>
+            <h3>反转为何总在第三天出现</h3>
+            <p>许多话题呈现高度相似的时间曲线：爆发、扩散、质疑、反转。了解这条曲线，能帮助读者在信息最密集的阶段保持判断力的稳定。</p>
+            <div class="article-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ 喜欢 <span class="like-num">112</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的文章。请尝试更换关键词，或点击“全部”查看所有内容。</p>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="handbook">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">理性手册</span>
+        <h2>写给读者的黑料绿帽海角使用说明</h2>
+        <p>信息辨识是一种可以练习的能力。下面四份简短的手册条目，可以在遇到新的传闻时按顺序对照检查，每一条都尽量写成可直接操作的动作。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>不急于下结论</h3>
+          <p>在缺少可验证材料时，"暂不清楚"是完整且诚实的回答。急于给出判断，往往会让后续的修正变得困难。</p>
+        </article>
+        <article class="card">
+          <h3>区分事实与推测</h3>
+          <p>把已知信息与自己的补充分开记录。很多误解恰恰来自把推测当成事实，然后把事实当作推论基础继续往下走。</p>
+        </article>
+        <article class="card">
+          <h3>关注表达的是否越界</h3>
+          <p>内容是否暴露了未经确认的个人信息、是否使用侮辱性称呼、是否鼓动他人行动，这些都是判断传播是否有害的直接指标。</p>
+        </article>
+        <article class="card">
+          <h3>把注意力还给自己</h3>
+          <p>如果一段内容让你持续不安，可以暂时离开。真正的情绪问题需要在现实关系里处理，而不是在不断的刷新中被反复触发。</p>
+        </article>
+      </div>
+      <div class="quote-block" style="margin-top:2em">
+        <h2>观察者的姿态</h2>
+        <p>黑料绿帽海角不提供定论，也不替代专业判断。它的作用是提供一套更慢、更可追溯的阅读方式：先找出谁在说，再看它说了什么，最后问一句——这个结论真的被材料支持吗？</p>
+        <p class="sign">—— 黑料绿帽海角 编辑部</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见疑问</span>
+        <h2>关于这个话题，读者最常问的五个问题</h2>
+        <p>点击每个问题可展开详细说明，内容会随持续整理而更新。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>为什么我要关心信息源，而不是直接看内容真假？</summary>
+          <div class="faq-body">因为在多数情况下，我们无法在第一时间获得完整材料。此时来源的可信度是最有效的替代理性判断的依据：长期运营、有明确身份、愿意公开信心的发布者，其内容可信度更高；而临时账号、无来源转述的内容，即使听起来合情合理，也不宜作为判断依据。</div>
+        </details>
+        <details class="faq-item">
+          <summary>看到疑似不实内容，举报还是忽略更合适？</summary>
+          <div class="faq-body">两者都有价值，区别在于内容的影响范围。如果你只是偶遇、没有扩散，可以保持沉默；如果内容正在被广泛转发且明显指向具体个人，向平台提交说明比在评论区争论更有效。反对不实信息，最有效的方式往往不是增加讨论量，而是减少它的传播路径。</div>
+        </details>
+        <details class="faq-item">
+          <summary>黑料绿帽海角的文章能作为判断依据吗？</summary>
+          <div class="faq-body">不能。这些文章提供的是观察框架与核实方法，不是对具体事件的事实认定。任何单一信源都不应被当作最终结论，包括本页内容在内。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如果我是当事人，看到相关内容该怎么办？</summary>
+          <div class="faq-body">第一步是保存页面与传播记录，注意时间与发布账号；第二步是避免与发布者陷入公开争论，因为争论本身会提升内容热度；第三步是视情况向平台或法律途径提出主张。透明与克制，通常比情绪化的回应更能保护自己的处境。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何向黑料绿帽海角提交线索或纠错？</summary>
+          <div class="faq-body">可以填写下方表单，选择对应的类型并留下联系方式。我们更关注可核验的材料来源描述，而非未经确认的指控内容；如果需要删除或更正已经发布的内容，请在表单中注明具体条目。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">投稿与联系</span>
+        <h2>把线索交给我们的正确方式</h2>
+        <p>如果你掌握可核验的材料，欢迎通过下方表单提交。我们偏好能说明来源、时间与可交叉验证方式的描述；对于无法核实的指控，会暂缓处理。提交后我们将在三个工作日内回复。</p>
+      </div>
+      <form id="submitForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fname">称呼</label>
+            <input id="fname" name="name" type="text" placeholder="怎么称呼你" required>
+          </div>
+          <div class="field">
+            <label for="ftype">提交类型</label>
+            <select id="ftype" name="type">
+              <option value="线索">提供线索</option>
+              <option value="纠错">内容纠错</option>
+              <option value="合作">媒体合作</option>
+              <option value="其他">其他事务</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="femail">联系方式</label>
+            <input id="femail" name="email" type="email" placeholder="邮箱或常用账号" required>
+          </div>
+          <div class="field">
+            <label for="fsource">信息来源说明</label>
+            <input id="fsource" name="source" type="text" placeholder="例如：原始发布页面、时间线">
+          </div>
+          <div class="field full">
+            <label for="fmsg">详细描述</label>
+            <textarea id="fmsg" name="message" placeholder="请尽量描述可核验的细节，避免未经确认的个人指控。" required></textarea>
+          </div>
+          <div class="field full">
+            <button class="btn btn-primary" type="submit">提交给编辑部</button>
+            <p class="feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑料绿帽海角</h3>
+        <p class="about">一个关注情感关系话题与网络传闻的信息观察页面。我们相信，慢一拍的核实，比快一步的判断更有价值。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#observe">话题观察</a></li>
+          <li><a href="#identify">传闻辨识</a></li>
+          <li><a href="#articles">深度文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读指南</h3>
+        <ul>
+          <li><a href="#handbook">理性手册</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">投稿联系</a></li>
+          <li><a href="#articles">文章筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li>只提供核实方法</li>
+          <li>不传播未经确认信息</li>
+          <li>尊重当事人边界</li>
+          <li>接受纠错与补充</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料绿帽海角 · 本页内容为观察与辨识框架，不构成事实认定。</span>
+      <span>更新于 2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    document.querySelectorAll('main section[id]').forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('data-nav') === current);
+    });
+    /* 回到顶部按钮 */
+    toTop.classList.toggle('is-show', window.scrollY > 500);
+  }, {passive:true});
+
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('is-show');
+    }, 2200);
+  }
+
+  /* 标签筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleList .article-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat') || '').split(' ');
+      var matchCat = (activeFilter === 'all') || cats.indexOf(activeFilter) !== -1;
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var visible = matchCat && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.classList.toggle('is-show', shown === 0);
+    searchHint.textContent = '当前显示 ' + shown + ' 篇文章' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '，可按标签与关键词进一步筛选。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞、收藏、复制链接 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已标记为喜欢' : '已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.article-card');
+      var title = card.querySelector('h3').textContent;
+      var link = location.href.split('#')[0] + '#articles';
+      var text = title + ' — ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('文章链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 表单提交 */
+  var form = document.getElementById('submitForm');
+  var feedback = document.getElementById('formFeedback');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var email = document.getElementById('femail').value.trim();
+    var msg = document.getElementById('fmsg').value.trim();
+    if(!name || !email || !msg){
+      feedback.style.color = '#c2455a';
+      feedback.textContent = '请填写称呼、联系方式和详细描述后再提交。';
+      return;
+    }
+    if(email.indexOf('@') === -1){
+      feedback.style.color = '#c2455a';
+      feedback.textContent = '请填写有效的邮箱地址，便于我们回复。';
+      return;
+    }
+    feedback.style.color = '#1c7a58';
+    feedback.textContent = '已收到你的提交，我们会在三个工作日内通过所留联系方式回复。';
+    form.reset();
+    showToast('提交成功，感谢你的线索');
+  });
+
+  /* 初始筛选状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>

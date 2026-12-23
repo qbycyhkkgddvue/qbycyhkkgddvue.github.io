@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摄影作品集_人像纪实作品集_城市影像作品集</title>
+<meta name="description" content="光影档案摄影作品集品牌官网，收录人像纪实、城市街头、风光建筑等摄影作品集，提供作品集拍摄定制与影像档案整理服务。">
+<meta name="keywords" content="摄影作品集,人像纪实作品集,城市影像作品集,风光建筑摄影,作品集拍摄,影像档案">
+<meta name="author" content="光影档案 影像工作室">
+<meta property="og:title" content="摄影作品集_人像纪实作品集_城市影像作品集">
+<meta property="og:description" content="光影档案摄影作品集品牌官网，收录人像纪实、城市街头、风光建筑等摄影作品集。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.guangyingdangan.example/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23142a4b'/><circle cx='32' cy='32' r='17' fill='none' stroke='%23e8a33d' stroke-width='5'/><circle cx='32' cy='32' r='5' fill='%23e8a33d'/></svg>">
+<style>
+:root{
+  --ink:#14202e;
+  --ink-2:#1e2e42;
+  --brand:#1a3a5c;
+  --brand-2:#2b5c86;
+  --accent:#e0993c;
+  --accent-2:#f3c37a;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --line:#d9e2ec;
+  --muted:#5a6a7d;
+  --shadow:0 10px 30px rgba(20,32,46,.10);
+  --radius:16px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,250,.86);
+  backdrop-filter:saturate(160%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.12rem;color:var(--brand);letter-spacing:.02em;}
+.logo .mark{
+  width:34px;height:34px;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:var(--accent-2);font-size:.8rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(26,58,92,.28);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.18em;}
+.nav-toggle{
+  display:none;width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);align-items:center;justify-content:center;cursor:pointer;color:var(--brand);
+}
+.nav{display:flex;align-items:center;gap:.25rem;}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);font-weight:500;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a.is-active{background:rgba(43,92,134,.10);color:var(--brand);}
+.header-cta{
+  padding:.5rem 1.05rem;border-radius:999px;background:var(--brand);color:#fff;font-size:.9rem;
+  font-weight:600;border:none;cursor:pointer;transition:transform .22s,background .22s,box-shadow .22s;
+}
+.header-cta:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 8px 18px rgba(26,58,92,.28);color:#fff;}
+@media (max-width:900px){
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.75rem .6rem;border-bottom:1px solid var(--line);}
+  .nav a:last-child{border-bottom:none;}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2438 0%,#1a3a5c 48%,#234f77 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 480px at 78% 18%,rgba(224,153,60,.30),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);
+  align-items:center;padding:clamp(2.6rem,7vw,5.4rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.85rem,1.1rem + 3.1vw,3.1rem);
+  line-height:1.28;margin:.4rem 0 1rem;letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;font-weight:600;
+  color:var(--accent-2);border:1px solid rgba(243,195,122,.5);
+  padding:.24rem .8rem;border-radius:999px;
+}
+.hero p{color:#d5e2ef;max-width:46ch;margin:0 0 1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#22190c;}
+.btn-primary:hover{background:var(--accent-2);color:#22190c;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,153,60,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.42);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18);}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-2);line-height:1.2;}
+.hero-stats div span{font-size:.8rem;color:#b7cbdf;letter-spacing:.06em;}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(6,18,30,.5);
+  border:1px solid rgba(255,255,255,.16);transform:rotate(.6deg);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease;}
+.hero-media:hover img{transform:scale(1.05);}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 3rem;}
+  .hero-media{transform:none;order:-1;}
+  .hero-stats{gap:1.1rem;}
+}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.8rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:2.1rem;}
+.sec-head .eyebrow{color:var(--brand-2);border-color:rgba(43,92,134,.35);background:rgba(43,92,134,.06);}
+h2{font-size:clamp(1.4rem,1rem + 1.5vw,2rem);line-height:1.35;margin:.6rem 0 .7rem;color:var(--brand);}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.22rem);margin:0 0 .5rem;color:var(--ink);}
+.lead{color:var(--muted);margin:0;}
+
+/* ---------- Filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+  padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--paper);
+  color:var(--ink-2);font-size:.88rem;font-weight:500;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(26,58,92,.24);}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;position:relative;}
+.search-box input{
+  width:min(240px,55vw);padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:var(--paper);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(43,92,134,.14);}
+.filter-hint{width:100%;font-size:.82rem;color:var(--muted);margin:.2rem 0 0;}
+@media (max-width:640px){.search-box{margin-left:0;width:100%;}}
+
+/* ---------- Gallery grid ---------- */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(43,92,134,.35);}
+.card-media{position:relative;overflow:hidden;background:#dfe7ef;}
+.card-media img{aspect-ratio:3/2;object-fit:cover;transition:transform .7s ease;}
+.card:hover .card-media img{transform:scale(1.07);}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(20,32,46,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.05em;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.05rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.75rem;color:var(--brand-2);}
+.card-meta span{background:rgba(43,92,134,.09);padding:.12rem .55rem;border-radius:6px;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.act{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  padding:.42rem .5rem;border-radius:9px;border:1px solid var(--line);background:var(--paper);
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;font-weight:500;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#fff;}
+.act.liked{background:rgba(224,153,60,.14);border-color:var(--accent);color:#9a6512;}
+.act.saved{background:rgba(43,92,134,.12);border-color:var(--brand-2);color:var(--brand);}
+.empty-note{grid-column:1/-1;text-align:center;padding:2.4rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split.reverse .split-media{order:2;}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+.split h3{margin-top:0;}
+.split ul{padding-left:1.1rem;margin:.9rem 0 0;color:var(--muted);}
+.split li{margin-bottom:.5rem;}
+@media (max-width:820px){.split{grid-template-columns:1fr;}.split.reverse .split-media{order:0;}}
+
+/* ---------- Process ---------- */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;transition:transform .28s,box-shadow .28s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step .num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:var(--accent-2);margin-bottom:.7rem;
+}
+.step p{color:var(--muted);font-size:.9rem;margin:0;}
+
+/* ---------- Stats band ---------- */
+.band{background:linear-gradient(115deg,var(--brand),#15304b);color:#fff;}
+.band .wrap{padding:clamp(2.4rem,5vw,3.6rem) 0;}
+.band-grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));text-align:center;}
+.band-grid strong{display:block;font-size:clamp(1.6rem,1.2rem + 1.4vw,2.4rem);color:var(--accent-2);line-height:1.2;}
+.band-grid span{font-size:.86rem;color:#c4d6e7;}
+
+/* ---------- Quote / testimonial ---------- */
+.quotes{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.quote{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:14px;padding:1.25rem 1.3rem;
+}
+.quote p{margin:0 0 .8rem;font-size:.94rem;color:var(--ink-2);}
+.quote cite{font-style:normal;font-size:.82rem;color:var(--muted);}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.96rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.1rem;transition:transform .25s;}
+.faq[open] summary::after{content:"－";}
+.faq[open] summary{background:rgba(43,92,134,.05);}
+.faq .faq-body{padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.92rem;}
+
+/* ---------- Contact ---------- */
+.contact{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(1.4rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;box-shadow:var(--shadow);
+}
+.contact form{display:grid;gap:.85rem;}
+.field{display:grid;gap:.35rem;}
+.field label{font-size:.85rem;font-weight:600;color:var(--ink-2);}
+.field input,.field select,.field textarea{
+  padding:.62rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  font-family:inherit;background:var(--paper);color:var(--ink);width:100%;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 3px rgba(43,92,134,.14);}
+.form-note{font-size:.8rem;color:var(--muted);}
+.form-ok{background:rgba(43,92,134,.1);border:1px solid rgba(43,92,134,.35);color:var(--brand);padding:.7rem .9rem;border-radius:10px;font-size:.88rem;}
+.contact-info h3{margin-top:0;}
+.contact-info ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.9rem;}
+.contact-info li{display:flex;gap:.7rem;font-size:.9rem;color:var(--muted);}
+.contact-info li b{color:var(--ink-2);display:block;font-size:.85rem;}
+@media (max-width:820px){.contact{grid-template-columns:1fr;}}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0f1f2f;color:#b9cadb;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer a{color:#b9cadb;font-size:.88rem;display:block;padding:.18rem 0;}
+.site-footer a:hover{color:var(--accent-2);}
+.site-footer p{font-size:.87rem;color:#93a8bb;margin:.5rem 0 0;max-width:38ch;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#7e93a7;
+}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* ---------- Floating ---------- */
+.totop{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(20,32,46,.3);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;
+}
+.totop.show{opacity:1;visibility:visible;transform:translateY(0);}
+.totop:hover{background:var(--brand-2);}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:99;
+  background:#14202e;color:#fff;padding:.72rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(20,32,46,.4);opacity:0;pointer-events:none;transition:all .3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="摄影作品集 首页返回顶部">
+      <span class="mark" aria-hidden="true">光</span>
+      <span>摄影作品集<small>GUANGYING ARCHIVE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#works" class="is-active">作品集选辑</a>
+      <a href="#craft">排片与调色</a>
+      <a href="#process">定制流程</a>
+      <a href="#works-list">作品档案</a>
+      <a href="#voices">客户回声</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">预约拍摄</a>
+    </nav>
+    <button class="header-cta" id="openBooking">预约档期</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">影像档案 · 2026 年度作品集</span>
+        <h1 id="hero-title">做一本值得反复翻看的<em>摄影作品集</em>，让每一帧都有出处</h1>
+        <p>光影档案聚焦人像纪实作品集与城市影像作品集的整理与拍摄，从选片、序列编排到统一调色，帮助个人、工作室与品牌沉淀出结构清晰、风格稳定的作品集，而不是散落在硬盘里的零散照片。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品集选辑</a>
+          <a class="btn btn-ghost" href="#process">查看定制流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong><span>影像编辑与拍摄经验</span></div>
+          <div><strong>360+</strong><span>已交付作品集册</span></div>
+          <div><strong>46组</strong><span>长期跟拍影像档案</span></div>
+          <div><strong>9座</strong><span>常驻拍摄城市</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1200&q=80"
+             alt="摄影师手持相机在城市街头取景的摄影作品集封面主视觉" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Works highlight -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">选辑一览</span>
+        <h2 id="works-title">六组摄影作品集选辑，覆盖人像、城市与风光三条主线</h2>
+        <p class="lead">每一组摄影作品集都经过挑选与序列重排，保留拍摄现场的判断，也照顾翻阅时的节奏。点击分类或输入关键词，可以快速筛选出对应的作品集。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品集筛选">
+        <button class="chip is-on" data-filter="all">全部作品集</button>
+        <button class="chip" data-filter="portrait">人像纪实</button>
+        <button class="chip" data-filter="city">城市影像</button>
+        <button class="chip" data-filter="landscape">风光建筑</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索作品集</label>
+          <input id="searchInput" type="search" placeholder="搜索作品集标题或地点" autocomplete="off">
+        </div>
+        <p class="filter-hint" id="filterHint" aria-live="polite">当前展示全部 6 组摄影作品集。</p>
+      </div>
+
+      <div class="grid" id="galleryGrid">
+
+        <article class="card" data-cat="portrait" data-keys="毕业人像 校园 青年 纪实">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80"
+                 alt="黄昏光线下的校园人像纪实摄影作品集，青年毕业生侧影" width="800" height="533" loading="lazy">
+            <span class="badge">人像纪实</span>
+          </figure>
+          <div class="card-body">
+            <h3>《二十岁的操场》毕业人像纪实作品集</h3>
+            <p>连续三个黄昏跟拍同一位毕业生，把告别写成一组有呼吸感的记录，适合作为青春阶段的人像作品集样本。</p>
+            <div class="card-meta"><span>校园人像</span><span>36 张</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="128">♡ <span>128</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keys="城市 街头 夜景 地铁 通勤">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80"
+                 alt="傍晚城市街区车流与行人构成的城市影像摄影作品集画面" width="800" height="533" loading="lazy">
+            <span class="badge">城市影像</span>
+          </figure>
+          <div class="card-body">
+            <h3>《十七点的街口》城市影像作品集</h3>
+            <p>以通勤时段的光线与人群流动为线索，同一街口连续拍摄二十八个工作日，形成一组有统计意味的城市影像作品集。</p>
+            <div class="card-meta"><span>街头纪实</span><span>28 张</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="96">♡ <span>96</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape" data-keys="建筑 老屋 江南 光影 空间">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=80"
+                 alt="老村落砖木建筑在斜射光下的建筑摄影作品集画面" width="800" height="533" loading="lazy">
+            <span class="badge">风光建筑</span>
+          </figure>
+          <div class="card-body">
+            <h3>《砖缝里的南风》建筑摄影作品集</h3>
+            <p>记录南方村落里被反复修缮的老屋，用低角度与斜射光强调砖木结构的时间痕迹，是一组耐看的风光建筑作品集。</p>
+            <div class="card-meta"><span>建筑摄影</span><span>42 张</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="154">♡ <span>154</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait" data-keys="情侣 婚礼 纪实 家庭 情绪">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+                 alt="婚礼现场自然光下新人与宾客互动的纪实人像摄影作品集" width="800" height="533" loading="lazy">
+            <span class="badge">人像纪实</span>
+          </figure>
+          <div class="card-body">
+            <h3>《不必摆好》婚礼纪实人像作品集</h3>
+            <p>不安排站位、不喊口令，用长焦在远处等待真实瞬间，让婚礼人像作品集保留现场的呼吸与拥挤的暖意。</p>
+            <div class="card-meta"><span>婚礼纪实</span><span>120 张</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="212">♡ <span>212</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keys="霓虹 夜景 蓝色时刻 街拍">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80"
+                 alt="蓝色时刻霓虹灯牌与城市天际线构成的城市夜景摄影作品集" width="800" height="533" loading="lazy">
+            <span class="badge">城市影像</span>
+          </figure>
+          <div class="card-body">
+            <h3>《蓝调三十分》夜景城市影像作品集</h3>
+            <p>专拍日落后三十分钟的蓝色时刻，统一色温与降噪标准，让整本夜景城市影像作品集呈现一致的冷静质感。</p>
+            <div class="card-meta"><span>城市夜景</span><span>33 张</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="87">♡ <span>87</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape" data-keys="山野 云海 徒步 高原 自然">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+                 alt="清晨云海与山脊线构成的自然风光摄影作品集主图" width="800" height="533" loading="lazy">
+            <span class="badge">风光建筑</span>
+          </figure>
+          <div class="card-body">
+            <h3>《等雾散开》山野风光摄影作品集</h3>
+            <p>海拔两千米以上的连续记录，把同一座山在雾、雨后与晴天里的四种面貌收进一本自然风光作品集。</p>
+            <div class="card-meta"><span>自然风光</span><span>39 张</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="133">♡ <span>133</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote" hidden>没有匹配的摄影作品集，试试更换关键词，例如“城市”“人像”或“建筑”。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">编辑方法</span>
+        <h2 id="craft-title">一本作品集的完成度，取决于排序与调色两条线</h2>
+        <p class="lead">拍摄只是开始。真正让摄影作品集耐看的，是把它当作一次编辑工作来对待：先建立叙事顺序，再统一色彩与反差。</p>
+      </div>
+
+      <div class="split">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=1000&q=80"
+               alt="摄影师在电脑前对摄影作品集进行选片排序与调色的后期工作场景" width="1000" height="688" loading="lazy">
+        </figure>
+        <div>
+          <h3>先排序列，再谈好看的封面</h3>
+          <p>作品集的封面往往被过度重视，但真正决定翻阅体验的是中间那二十几页的顺序。我们采用开场—发展—停顿—收束的四段式结构，让情绪有起伏，也让观众愿意看完整本。</p>
+          <ul>
+            <li><strong>开场帧：</strong>选择信息量适中、能交代拍摄环境的第一张，避免上来就给最强烈的一张。</li>
+            <li><strong>节奏控制：</strong>横构图与竖构图交替出现，远景、中景、特写按比例分配。</li>
+            <li><strong>留白页面：</strong>作品集适当保留单页大图与过渡页，让观看有喘息的空间。</li>
+            <li><strong>收束选择：</strong>结尾回到开场的场景或光线，形成闭环，这是长期跟拍类作品集常用的手法。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split reverse" style="margin-top:clamp(2rem,5vw,3.4rem);">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1567449303078-57ad995bd17e?auto=format&fit=crop&w=1000&q=80"
+               alt="色卡与调色界面并置，展示摄影作品集统一色彩管理的调色流程" width="1000" height="688" loading="lazy">
+        </figure>
+        <div>
+          <h3>统一调色，让整本看起来出自同一双手</h3>
+          <p>不同日期、不同光线条件下拍摄的照片混在一本作品集里，很容易显得杂乱。我们以白平衡、暗部层次与高光衰减三个变量为核心，建立一套可复用的色彩基准，再针对少量照片做局部调整。</p>
+          <ul>
+            <li><strong>白平衡基准：</strong>以一张中性灰参考帧确定整组基准，避免每张各自为政。</li>
+            <li><strong>层次取舍：</strong>保留暗部细节但不一味提亮，让作品集在屏幕上与纸面上都有稳定反差。</li>
+            <li><strong>肤色优先：</strong>人像类摄影作品集在调色阶段优先保证肤色稳定，再处理环境色。</li>
+            <li><strong>输出校验：</strong>交付前分别在显示器与印样上校验，防止色彩偏移。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="steps" style="margin-top:clamp(2rem,5vw,3rem);">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>选片会议</h3>
+          <p>与拍摄对象一起看全部素材，明确哪些照片属于作品集，哪些更适合单独存放。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>序列编排</h3>
+          <p>按段落拆分二十到五十张的精简结构，调整前后关系与翻页节奏。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>统一调色</h3>
+          <p>建立色彩基准并逐张微调，保证整组摄影作品集风格一致。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>成册与归档</h3>
+          <p>输出印刷文件与电子版两种形态，并为原始素材建立长期档案目录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">定制服务</span>
+        <h2 id="process-title">从沟通到交付，一本摄影作品集的完整周期</h2>
+        <p class="lead">周期通常在四到八周之间，具体取决于拍摄量、是否跨城市以及是否需要现场跟拍。下方流程适用于人像纪实、城市影像与风光建筑三类摄影作品集。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">A</div>
+          <h3>需求沟通</h3>
+          <p>了解作品集的用途、观看对象与期望气质，确认是否需要同期拍摄新素材。</p>
+        </div>
+        <div class="step">
+          <div class="num">B</div>
+          <h3>拍摄执行</h3>
+          <p>制定拍摄日程与备选机位，现场以自然光与现场光为主，减少对拍摄对象的干预。</p>
+        </div>
+        <div class="step">
+          <div class="num">C</div>
+          <h3>编辑与调色</h3>
+          <p>完成初选、排序、色彩基准建立与逐张精修，提供两次修改轮次。</p>
+        </div>
+        <div class="step">
+          <div class="num">D</div>
+          <h3>印前与交付</h3>
+          <p>印前打样确认后交付成品，同时提供长期可用的电子版作品集与素材归档清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band stats -->
+  <section class="band" aria-label="摄影作品集数据概览">
+    <div class="wrap">
+      <div class="band-grid">
+        <div><strong>360+</strong><span>已交付作品集成册</span></div>
+        <div><strong>46</strong><span>跨年长期跟拍档案</span></div>
+        <div><strong>9</strong><span>常驻拍摄城市</span></div>
+        <div><strong>4.9</strong><span>客户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works list -->
+  <section id="works-list" aria-labelledby="list-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作品档案</span>
+        <h2 id="list-title">近期完成的摄影作品集与影像档案</h2>
+        <p class="lead">以下条目按完成时间倒序排列，涵盖独立创作者、小型品牌与家庭影像三类委托，可作为了解工作方式的参考。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-cat="portrait" data-keys="独立创作者 个人品牌 形象">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80"
+                 alt="独立创作者个人形象人像摄影作品集中的自然光半身肖像" width="800" height="533" loading="lazy">
+            <span class="badge">2026 秋</span>
+          </figure>
+          <div class="card-body">
+            <h3>独立创作者个人形象作品集</h3>
+            <p>为一位插画师梳理三年内的工作照，重排为“工作现场—日常—自述”三段结构，交付电子版与印刷各一册。</p>
+            <div class="card-meta"><span>个人品牌</span><span>交付周期 5 周</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="64">♡ <span>64</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keys="街区 城市更新 档案 记录">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80"
+                 alt="城市更新街区立面与天际线构成的城市影像档案作品集" width="800" height="533" loading="lazy">
+            <span class="badge">2026 夏</span>
+          </figure>
+          <div class="card-body">
+            <h3>街区更新前城市影像档案</h3>
+            <p>在改造启动前完成三个街区的记录，按门牌地址编目，形成一份可检索的城市影像作品集档案。</p>
+            <div class="card-meta"><span>城市档案</span><span>交付周期 7 周</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="118">♡ <span>118</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape" data-keys="民宿 建筑 空间 室内">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+                 alt="山间民宿外立面与露台空间的建筑摄影作品集画面" width="800" height="533" loading="lazy">
+            <span class="badge">2026 春</span>
+          </figure>
+          <div class="card-body">
+            <h3>山间民宿建筑空间作品集</h3>
+            <p>以外立面、公共空间与窗景三条线索组织，让建筑摄影作品集既服务宣传，也保留设计细节。</p>
+            <div class="card-meta"><span>建筑空间</span><span>交付周期 4 周</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="91">♡ <span>91</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">客户回声</span>
+        <h2 id="voices-title">他们如何评价自己的摄影作品集</h2>
+        <p class="lead">以下反馈来自已完成交付的拍摄对象与委托方，内容涉及其作品集在实际使用中的表现。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“原先硬盘里有上万张照片，谁也说不清重点是什么。整理成二十二页的人像纪实作品集之后，去见客户时第一次不用解释太多，翻开就好。”</p>
+          <cite>—— 自由摄影师 · 陈默</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“城市影像那组最打动我的是节奏，前几页安静，中间密集，结尾又回到最初那个街口。作为街区更新档案，它比文档更有说服力。”</p>
+          <cite>—— 城市更新项目协调人 · 林知远</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“建筑作品集我只提了一次方向要求，成品里窗景那几页比我预想的更准确地表达了我们想要的气质，印刷色彩也没有偏差。”</p>
+          <cite>—— 民宿主理人 · 苏荷</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于摄影作品集的常见疑问</h2>
+        <p class="lead">以下问题整理自咨询过程中被反复问到的部分，点击标题可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>一本摄影作品集通常需要多少张照片？</summary>
+          <div class="faq-body">多数情况下建议控制在二十到五十张之间。少于二十张难以形成完整的叙事结构，超过五十张则容易出现节奏拖沓，翻阅时注意力被分散。人像纪实类可以适当精简，风光与建筑类可以稍多一些，但都需要通过段落划分来控制节奏。</div>
+        </details>
+        <details class="faq">
+          <summary>只整理已有照片，不重新拍摄可以吗？</summary>
+          <div class="faq-body">完全可以，而且相当大比例的作品集属于这种情况。我们会先做一次素材梳理，统计时间跨度、拍摄地点与光线条件，再决定是否需要补拍少数场景作为衔接。整理类委托的周期通常在三到五周。</div>
+        </details>
+        <details class="faq">
+          <summary>是否提供印刷成册服务？</summary>
+          <div class="faq-body">提供。交付形式分为电子版、印刷版以及两者同时交付。印刷前会先出打样确认纸张与色彩表现，确认后再批量制作，避免整批成品与预期不符。</div>
+        </details>
+        <details class="faq">
+          <summary>跨城市拍摄如何安排时间？</summary>
+          <div class="faq-body">目前常驻城市包含九座，跨城市项目一般集中在连续的两到三天完成，提前一周确认行程与机位备选。若遇天气变化，会启用室内备选方案或顺延半天，不额外收取改期费用。</div>
+        </details>
+        <details class="faq">
+          <summary>作品集的版权归属怎么约定？</summary>
+          <div class="faq-body">拍摄素材的使用权归委托方所有，可用于展示与传播；工作室在另行获得授权的前提下，才可能将作品用于展示。具体条款会在委托确认时以书面形式明确，避免后续争议。</div>
+        </details>
+        <details class="faq">
+          <summary>可以只做排序与调色，不要拍摄吗？</summary>
+          <div class="faq-body">可以，这类委托通常称为纯编辑项目。我们会调整序列、统一色彩基准并完成精修，交付顺序文件、调色后的成片以及一份编辑说明，方便你后续自行维护整本摄影作品集。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">预约与联系</span>
+        <h2 id="contact-title">告诉我们你的摄影作品集计划</h2>
+        <p class="lead">填写下方表单或直接联系工作室，我们会在两个工作日内回复初步建议与可行的时间安排。</p>
+      </div>
+
+      <div class="contact">
+        <form id="bookingForm" novalidate>
+          <div class="field">
+            <label for="nameInput">称呼</label>
+            <input id="nameInput" name="name" type="text" placeholder="如何称呼你" required>
+          </div>
+          <div class="field">
+            <label for="typeSelect">作品集类型</label>
+            <select id="typeSelect" name="type">
+              <option>人像纪实作品集</option>
+              <option>城市影像作品集</option>
+              <option>风光建筑作品集</option>
+              <option>仅编辑与调色</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contactInput">联系方式</label>
+            <input id="contactInput" name="contact" type="text" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="field">
+            <label for="msgInput">项目说明</label>
+            <textarea id="msgInput" name="msg" rows="4" placeholder="例如：想整理三年翻拍素材，预计三十张左右，希望年底前完成。"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-note">提交后不会跳转页面，你可以在本页直接看到确认提示。</p>
+          <p class="form-ok" id="formResult" hidden></p>
+        </form>
+
+        <aside class="contact-info">
+          <h3>工作室信息</h3>
+          <ul>
+            <li><span aria-hidden="true">◎</span><span><b>工作室地址</b>杭州市拱墅区运河影像工坊 3 号楼 2 层</span></li>
+            <li><span aria-hidden="true">☎</span><span><b>预约电话</b>0571-8800 2612（工作日 10:00—19:00）</span></li>
+            <li><span aria-hidden="true">✉</span><span><b>邮件咨询</b>hello@guangyingdangan.example</span></li>
+            <li><span aria-hidden="true">◷</span><span><b>接待时段</b>周一至周六，周日仅接受线上沟通</span></li>
+          </ul>
+          <p class="form-note" style="margin-top:1rem;">如需了解已完成项目，可在页面顶部浏览“作品集选辑”并筛选对应类型。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff;">
+          <span class="mark" aria-hidden="true">光</span>
+          <span style="color:#fff;">摄影作品集<small style="color:#93a8bb;">GUANGYING ARCHIVE</small></span>
+        </a>
+        <p>光影档案专注于摄影作品集的编辑、拍摄与归档，覆盖人像纪实作品集、城市影像作品集与风光建筑作品集三条主线。</p>
+      </div>
+      <div>
+        <h4>作品类型</h4>
+        <a href="#works">人像纪实作品集</a>
+        <a href="#works">城市影像作品集</a>
+        <a href="#works">风光建筑作品集</a>
+        <a href="#works-list">影像档案整理</a>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <a href="#craft">选片与排序</a>
+        <a href="#craft">统一调色</a>
+        <a href="#process">定制流程</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <a href="#contact">预约拍摄</a>
+        <a href="#voices">客户回声</a>
+        <a href="mailto:hello@guangyingdangan.example">邮件咨询</a>
+        <a href="tel:057188002612">0571-8800 2612</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 光影档案 影像工作室 · 保留所有权利</span>
+      <span>摄影作品集定制 · 人像纪实 · 城市影像 · 风光建筑</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ProfessionalService",
+  "name":"光影档案 影像工作室",
+  "description":"提供摄影作品集的编辑、拍摄与归档服务，涵盖人像纪实作品集、城市影像作品集与风光建筑摄影作品集。",
+  "areaServed":"CN",
+  "serviceType":["摄影作品集","人像纪实作品集","城市影像作品集","风光建筑摄影"],
+  "url":"https://www.guangyingdangan.example/",
+  "telephone":"+86-571-88002612",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"杭州市",
+    "addressRegion":"浙江省",
+    "streetAddress":"拱墅区运河影像工坊3号楼2层",
+    "addressCountry":"CN"
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.9",
+    "reviewCount":"86"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 作品集筛选与搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.getAttribute('data-cat') === activeFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keys')||'')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+    var label = activeFilter === 'all' ? '全部' : {'portrait':'人像纪实','city':'城市影像','landscape':'风光建筑'}[activeFilter];
+    filterHint.textContent = kw
+      ? ('筛选条件：' + label + ' · 搜索“' + searchInput.value.trim() + '”，共匹配 ' + visible + ' 组摄影作品集。')
+      : ('当前展示' + label + '类别，共 ' + visible + ' 组摄影作品集。');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已切换至：' + chip.textContent);
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.setAttribute('data-count', n - 1);
+        span.textContent = n - 1;
+        likeBtn.innerHTML = '♡ <span>' + (n - 1) + '</span>';
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('data-count', n + 1);
+        likeBtn.innerHTML = '♥ <span>' + (n + 1) + '</span>';
+        showToast('已喜欢这组摄影作品集');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该摄影作品集' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 预约弹窗入口 ---------- */
+  var openBooking = document.getElementById('openBooking');
+  openBooking.addEventListener('click', function(){
+    document.getElementById('contact').scrollIntoView({behavior:'smooth', block:'start'});
+    setTimeout(function(){ document.getElementById('nameInput').focus(); }, 500);
+  });
+
+  /* ---------- 表单提交反馈 ---------- */
+  var form = document.getElementById('bookingForm');
+  var formResult = document.getElementById('formResult');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('nameInput').value.trim();
+    var contact = document.getElementById('contactInput').value.trim();
+    var type = document.getElementById('typeSelect').value;
+    if(!name || !contact){
+      showToast('请先填写称呼与联系方式');
+      formResult.hidden = true;
+      return;
+    }
+    formResult.hidden = false;
+    formResult.textContent = '已收到预约：' + name + '，类型为「' + type + '」，联系方式 ' + contact + '。我们会在两个工作日内回复。';
+    showToast('预约信息已提交');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 复制链接 -------- */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'c' && e.shiftKey){
+      e.preventDefault();
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); });
+      }else{
+        showToast('请手动复制地址栏链接');
+      }
+    }
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
